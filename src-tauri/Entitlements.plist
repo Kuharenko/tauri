@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Пісочниця macOS. Дозволу на мережу (network.client / network.server) НЕМАЄ навмисно:
+         вихід в інтернет блокує сама система. -->
+    <key>com.apple.security.app-sandbox</key>
+    <true/>
+    <!-- Доступ лише до файлів і папок, які адміністратор сам вибрав у діалозі (документи, бекап, експорт) -->
+    <key>com.apple.security.files.user-selected.read-write</key>
+    <true/>
+</dict>
+</plist>
